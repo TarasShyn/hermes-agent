@@ -1,0 +1,19 @@
+plugin-catalog/adaptlypost.yaml
+  s_fbe4af4b491539::t_428b5695be1f64 4-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9efd71f37c468081f6ee36b6ce4fc34d0269aa9d",
+  "prompts": {},
+  "sessions": {
+    "s_fbe4af4b491539": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "78a1e381-5ac7-40f3-9d48-21b5abce7d8e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Taras Shynkarenko <contact@tarasshynkarenko.com>"
+    }
+  }
+}
