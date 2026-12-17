@@ -1,0 +1,14 @@
+plugin-catalog/adaptlypost.yaml
+  h_733208c450be89 4-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ff65a2d7438bdb19a82ff41e412aa84623afc598",
+  "prompts": {},
+  "humans": {
+    "h_733208c450be89": {
+      "author": "Taras Shynkarenko <contact@tarasshynkarenko.com>"
+    }
+  }
+}
