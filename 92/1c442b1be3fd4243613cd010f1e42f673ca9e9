@@ -1,0 +1,19 @@
+plugin-catalog/redreplier.yaml
+  s_08385652aa5102::t_dc2a7603525759 4-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "921c442b1be3fd4243613cd010f1e42f673ca9e9",
+  "prompts": {},
+  "sessions": {
+    "s_08385652aa5102": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "aa465e24-f233-404a-bcdb-a9025564a9c4",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Taras Shynkarenko <contact@tarasshynkarenko.com>"
+    }
+  }
+}
