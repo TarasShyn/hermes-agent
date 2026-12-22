@@ -1,0 +1,19 @@
+plugin-catalog/flowsery.yaml
+  s_08385652aa5102::t_28ad817b9c8559 4-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2340977ac6ec990acbf25a326c7a3ebe29e228d0",
+  "prompts": {},
+  "sessions": {
+    "s_08385652aa5102": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "aa465e24-f233-404a-bcdb-a9025564a9c4",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Taras Shynkarenko <contact@tarasshynkarenko.com>"
+    }
+  }
+}
